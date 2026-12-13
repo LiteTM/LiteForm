@@ -1,0 +1,15 @@
+name: LiteFormExample
+main: liteformexample\Main
+version: 1.0.0
+api: 5.0.0
+author: phrqndy
+description: Demo of every LiteForm feature. Copy src/liteform into src/ before loading.
+commands:
+  forms:
+    description: Open the LiteForm demo menu
+    usage: "/forms"
+    permission: liteformexample.command
+permissions:
+  liteformexample.command:
+    description: Use /forms
+    default: true
